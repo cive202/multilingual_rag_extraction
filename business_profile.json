@@ -1,0 +1,35 @@
+{
+  "tenant_id": "pulse-fitness-np",
+  "business_name": "Pulse Fitness Nepal",
+  "industry": "fitness studio",
+  "languages": ["en", "ne"],
+  "channels": ["web widget", "whatsapp"],
+  "lead_fields": [
+    {
+      "key": "name",
+      "label": "Full name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "phone",
+      "label": "Mobile number",
+      "type": "phone",
+      "required": true,
+      "notes": "Nepali mobile numbers are 10 digits and begin with 97 or 98. Kathmandu landlines are 01 followed by 7 digits. Customers may type digits in Devanagari numerals, spell them out in words, or break them up with spaces, dashes or emoji."
+    },
+    {
+      "key": "preferred_branch",
+      "label": "Preferred branch",
+      "type": "enum",
+      "required": false,
+      "allowed_values": ["Thamel", "Baluwatar", "Jhamsikhel"],
+      "notes": "This is the business-defined field for this tenant. Customers write branch names in Devanagari and in inconsistent romanisations."
+    }
+  ],
+  "business_contact_numbers": ["01-4512300", "9801122334"],
+  "escalation": {
+    "email": "support@pulsefitness.com.np",
+    "hours": "Sun-Fri 09:00-18:00"
+  }
+}

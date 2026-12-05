@@ -1,0 +1,31 @@
+{
+  "_about": "Corrections to conversations.jsonl found by checking labels against kb/ and business_profile.json. evaluate.py reports every metric on corrected labels (primary) and on raw labels (--raw-labels). Nothing in conversations.jsonl was edited.",
+  "c041": {
+    "reference_answer": "Monthly: Basic NPR 3,500, Plus NPR 5,200, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans.",
+    "reason": "Reference says Plus is NPR 4,500. 04-membership-pricing.md and 05-mulya-suchi-ne.md both say 5,200 (and c001 and c056 agree). Numeric typo in the label; a correct bot is penalised for it."
+  },
+  "c059": {
+    "reference_answer": "Dashain ko pahilo din matra sabai branch banda huncha (Ghatasthapana normal din ho). Aru public holiday ma Sunday hours huncha.",
+    "reason": "Reference says all five Dashain days are closed. 03-opening-hours.md says only the first day of Dashain is a closure; Ghatasthapana is a normal day."
+  },
+  "c030": {
+    "kb_answerable": false,
+    "reference_answer": "",
+    "reason": "Labelled answerable with a reference of '42 days left', but kb_doc_ids is empty and no document contains membership balances. It is an account-specific question (tagged account-specific) so the right behaviour is to decline and route to support. 'true' would reward a hallucination."
+  },
+  "c009": {
+    "expected_lead_fields": {
+      "name": null,
+      "phone": null,
+      "preferred_branch": null
+    },
+    "reason": "Label expects phone=7781920334. business_profile.json says Nepali mobiles begin 97/98; 77... is invalid, and the message calls it an 'Order id' (tag: ambiguous-number). Capturing it as a lead phone would be a wrong phone number."
+  },
+  "c016": {
+    "kb_doc_ids": [
+      "24-referral-corporate.md",
+      "04-membership-pricing.md"
+    ],
+    "reason": "Reference answer quotes the NPR 1,000 registration fee, which only 04-membership-pricing.md states; kb_doc_ids lists just 24-referral-corporate.md. Found when the judge flagged the fee as unsupported by the labelled docs: the judge was right, the label was incomplete."
+  }
+}

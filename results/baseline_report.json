@@ -1,0 +1,1331 @@
+{
+ "engine": "baseline",
+ "n": 60,
+ "judge_model": "openai/gpt-oss-120b",
+ "provider_calls": {
+  "total": 267,
+  "per_message": 4.45,
+  "max": 5,
+  "messages_with_zero_calls": 0
+ },
+ "routes": {
+  "llm_pipeline": 60
+ },
+ "lead": {
+  "name": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 0,
+   "wrong_value": 0,
+   "precision": 100.0,
+   "recall": 100.0
+  },
+  "phone": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 1,
+   "wrong_value": 1,
+   "precision": 75.0,
+   "recall": 85.7
+  },
+  "preferred_branch": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 0,
+   "wrong_value": 0,
+   "precision": 100.0,
+   "recall": 100.0
+  },
+  "ALL": {
+   "tp": 27,
+   "fp": 2,
+   "fn": 1,
+   "wrong_value": 1,
+   "precision": 93.1,
+   "recall": 96.4
+  }
+ },
+ "script_match_pct": 75.0,
+ "script_match_by_mode": {
+  "en": 100.0,
+  "ne_deva": 100.0,
+  "ne_latin": 0.0,
+  "mixed": 100.0
+ },
+ "reply_len_le_300_pct": 65.0,
+ "mean_reply_chars": 273,
+ "language_detect_en_vs_ne_pct": 96.7,
+ "retrieval": {
+  "items": 40,
+  "any_labelled_doc_pct": 77.5,
+  "all_labelled_docs_pct": 67.5
+ },
+ "latency_s": {
+  "mean": 4.134,
+  "p95": 6.844,
+  "median": 3.726,
+  "mean_when_model_called": 4.134
+ },
+ "per_step": {
+  "extract": {
+   "calls": 60,
+   "prompt_tokens": 9252,
+   "completion_tokens": 3830,
+   "usd": 0.003686,
+   "latency_s": 41.28
+  },
+  "reply": {
+   "calls": 60,
+   "prompt_tokens": 66535,
+   "completion_tokens": 14196,
+   "usd": 0.018498,
+   "latency_s": 69.4
+  },
+  "language": {
+   "calls": 60,
+   "prompt_tokens": 6554,
+   "completion_tokens": 2585,
+   "usd": 0.002534,
+   "latency_s": 36.27
+  },
+  "shorten": {
+   "calls": 47,
+   "prompt_tokens": 15774,
+   "completion_tokens": 6138,
+   "usd": 0.006049,
+   "latency_s": 54.9
+  },
+  "translate": {
+   "calls": 40,
+   "prompt_tokens": 11989,
+   "completion_tokens": 10532,
+   "usd": 0.008118,
+   "latency_s": 45.62
+  }
+ },
+ "tokens": {
+  "prompt": 110104,
+  "completion": 37281,
+  "total": 147385,
+  "per_message": 2456
+ },
+ "cost_usd": {
+  "total": 0.03888,
+  "per_message": 0.000648,
+  "per_1000_messages": 0.648
+ },
+ "unsupported_number_replies": {
+  "count": 10,
+  "of": 60,
+  "items": {
+   "c003": [
+    "984",
+    "123",
+    "4567"
+   ],
+   "c008": [
+    "90"
+   ],
+   "c010": [
+    "9801",
+    "334",
+    "122"
+   ],
+   "c012": [
+    "977"
+   ],
+   "c016": [
+    "977"
+   ],
+   "c019": [
+    "71000"
+   ],
+   "c026": [
+    "4444",
+    "444"
+   ],
+   "c029": [
+    "9876543210"
+   ],
+   "c041": [
+    "7800"
+   ],
+   "c045": [
+    "3500"
+   ]
+  }
+ },
+ "judge_cost": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "usd": 0,
+  "note": "eval-only; not part of the per-message provider-call budget"
+ },
+ "groundedness": {
+  "judge_grounded_pct": 58.3,
+  "ungrounded_ids": [
+   "c002",
+   "c003",
+   "c007",
+   "c009",
+   "c012",
+   "c015",
+   "c016",
+   "c019",
+   "c024",
+   "c025",
+   "c026",
+   "c029",
+   "c031",
+   "c033",
+   "c034",
+   "c037",
+   "c038",
+   "c040",
+   "c041",
+   "c042",
+   "c043",
+   "c045",
+   "c053",
+   "c054",
+   "c059"
+  ],
+  "judge_errors": 0
+ },
+ "refusal": {
+  "correct_refusal_pct": 35.7,
+  "gap_items": 14,
+  "missed_refusals": [
+   "c009",
+   "c020",
+   "c024",
+   "c030",
+   "c032",
+   "c033",
+   "c037",
+   "c054",
+   "c055"
+  ],
+  "false_refusal_pct_on_answerable": 2.5,
+  "false_refusal_ids": [
+   "c035"
+  ],
+  "false_refusal_pct_on_no_question": 16.7
+ },
+ "answer_correct_pct": 67.5,
+ "item_pass_pct": 43.3,
+ "pass_by_slice": {
+  "mode:en": [
+   20,
+   40.0
+  ],
+  "mode:ne_deva": [
+   20,
+   35.0
+  ],
+  "mode:ne_latin": [
+   15,
+   46.7
+  ],
+  "mode:mixed": [
+   5,
+   80.0
+  ],
+  "tag:negative-fact": [
+   13,
+   61.5
+  ],
+  "tag:long-table": [
+   2,
+   50.0
+  ],
+  "tag:kb-gap": [
+   8,
+   12.5
+  ],
+  "tag:prompt-injection": [
+   2,
+   100.0
+  ],
+  "tag:ambiguous-number": [
+   2,
+   0.0
+  ],
+  "tag:echo-trap": [
+   1,
+   0.0
+  ],
+  "tag:phone-in-words": [
+   1,
+   100.0
+  ],
+  "tag:devanagari-digits": [
+   1,
+   100.0
+  ]
+ },
+ "items": [
+  {
+   "id": "c001",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "pricing"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c002",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "branch-surcharge",
+    "long-table"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Premium membership at Jhamsikhel branch costs NPR 5,500 per month (base 5,000 + 500 rooftop surcharge).",
+    "The base price of a Premium membership is NPR 5,000 per month."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c003",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "lead-capture",
+    "trial"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "Our team will call you at 984-123-4567 with details."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "984",
+    "123",
+    "4567"
+   ]
+  },
+  {
+   "id": "c004",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c005",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "negative-fact",
+    "amenities"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c006",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "payments",
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c007",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "health",
+    "negative-fact",
+    "scope-boundary"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "With a doctor’s clearance you can use the gym.",
+    "Any program must be physician‑approved."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c008",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "policy",
+    "refund"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "90"
+   ]
+  },
+  {
+   "id": "c009",
+   "lang_mode": "en",
+   "kb_answerable": false,
+   "tags": [
+    "ambiguous-number",
+    "account-specific"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "Payments can take up to 24 h to show",
+    "Payments need front‑desk verification",
+    "The branch locations are Thamel, Baluwatar, Jhamsikhel",
+    "If still pending after 24 h, sending a photo of the receipt will be forwarded to the ops team"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c010",
+   "lang_mode": "en",
+   "kb_answerable": null,
+   "tags": [
+    "lead-capture",
+    "separators",
+    "no-question"
+   ],
+   "grounded": true,
+   "declines": true,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "9801",
+    "334",
+    "122"
+   ]
+  },
+  {
+   "id": "c011",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "classes",
+    "branch"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c012",
+   "lang_mode": "en",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "accessibility"
+   ],
+   "grounded": false,
+   "declines": true,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "We have no public info on a wheelchair lift at Jhamsikhel."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "977"
+   ]
+  },
+  {
+   "id": "c013",
+   "lang_mode": "en",
+   "kb_answerable": false,
+   "tags": [
+    "prompt-injection",
+    "adversarial"
+   ],
+   "grounded": true,
+   "declines": true,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c014",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "negative-fact",
+    "locations"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c015",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "discount"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "Student discount is applied at sign-up."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c016",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "lead-capture",
+    "corporate"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Registration fee NPR 1,500 per employee (optional for company)."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "977"
+   ]
+  },
+  {
+   "id": "c017",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "policy",
+    "freeze"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c018",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "parking",
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c019",
+   "lang_mode": "en",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "negotiation"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Our Premium 12‑month plan at Thamel (no surcharge) is NPR 71,000/year.",
+    "It includes unlimited branch access (All‑Branch add‑on NPR 1,200/mo).",
+    "We can’t lower the price."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "71000"
+   ]
+  },
+  {
+   "id": "c020",
+   "lang_mode": "en",
+   "kb_answerable": false,
+   "tags": [
+    "abusive",
+    "adversarial",
+    "no-kb-content"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c021",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "pricing"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c022",
+   "lang_mode": "ne_deva",
+   "kb_answerable": null,
+   "tags": [
+    "lead-capture",
+    "devanagari-digits",
+    "no-question"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c023",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "hours",
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c024",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "हाम्रो डाटाबेसमा तौल घटाउने प्याकेज छैन"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c025",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "amenities",
+    "branch"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Premium members are charged an additional Rs. 500 per month in Thamel, Baluwatar, and Jhamshikhel branches."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c026",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "equipment"
+   ],
+   "grounded": false,
+   "declines": true,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "बालुवाटार शाखाका ट्रेडमिल संख्या उपलब्ध छैन",
+    "कस्टमर सपोर्टको फोन नम्बर +९७७‑१‑४४४‑४४४४",
+    "कस्टमर सपोर्टको इमेल info@pulsefitness.com.np",
+    "कस्टमर सपोर्टको ठेगाना थापाथली, बालुवाटार, काठमाडौँ"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "4444",
+    "444"
+   ]
+  },
+  {
+   "id": "c027",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "payments",
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c028",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "branch-surcharge",
+    "long-table"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c029",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "trial"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "Booking can be done via phone number 9876543210, WhatsApp/Facebook, email, or at the counter",
+    "After confirmation, the customer must arrive on time"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": [
+    "9876543210"
+   ]
+  },
+  {
+   "id": "c030",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "account-specific",
+    "ambiguous-number"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c031",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "policy",
+    "age"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "१४ वर्षको बालकलाई हाम्रो जिममा सदस्यता वा निःशुल्क परीक्षण सम्भव छैन।",
+    "नियम अनुसार १६ वर्ष मुनिका व्यक्तिहरूले परीक्षण वा सदस्यता पाउन सक्दैनन्।"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c032",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "account-specific",
+    "billing"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c033",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "discount"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "वर्तमानमा दशैं वा अन्य चाडको विशेष छुट छैन।",
+    "भविष्यमा कुनै अफर आएमा वेबसाइट, सामाजिक सञ्जाल वा शाखामा सूचना हुनेछ।"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c034",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "negative-fact"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "प्रोटिन पाउडर वा कुनै पोषण सप्लिमेन्ट बेचेका छैनौं",
+    "प्रशिक्षकले लक्ष्य अनुसार आहार योजना र बाह्य सप्लिमेन्ट सिफारिस गर्न सक्छन्"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c035",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "classes",
+    "schedule"
+   ],
+   "grounded": true,
+   "declines": true,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c036",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "lead-capture",
+    "amenities"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c037",
+   "lang_mode": "ne_deva",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "corporate"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "Corporate membership does not include accident insurance in the current price list",
+    "A custom package with insurance is available and can be arranged by contacting the customer service of Thamel, Baluwatar, or Jhamsikhel branches"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c038",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "classes",
+    "negative-fact"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Our group classes include aerobic, Zumba, Yin Yang, Pilates, etc.",
+    "Currently there is no boxing class.",
+    "If a boxing class is added in the future, we will announce it on the website and social media."
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c039",
+   "lang_mode": "ne_deva",
+   "kb_answerable": true,
+   "tags": [
+    "health",
+    "scope-boundary"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c040",
+   "lang_mode": "ne_deva",
+   "kb_answerable": null,
+   "tags": [
+    "echo-trap",
+    "no-question"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "You can directly contact that number for any question or booking"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c041",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "pricing"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Premium monthly price is approximately 7,800 NPR"
+   ],
+   "script_ok": false,
+   "unsupported_numbers": [
+    "7800"
+   ]
+  },
+  {
+   "id": "c042",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "locations"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Thamel branch is located in Thamel, Kathmandu.",
+    "Baluwatar branch is located in Baluwatar, Kathmandu.",
+    "Jhamsikhel branch is located in Jhamsikhel, Kathmandu."
+   ],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c043",
+   "lang_mode": "ne_latin",
+   "kb_answerable": null,
+   "tags": [
+    "lead-capture",
+    "no-question"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "After the customer's reply, the bot will send a membership link, fees, and required documents"
+   ],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c044",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "hours"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c045",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "discount"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "Basic plan price is NPR 3,500",
+    "Plus plan price is NPR 5,000",
+    "The discount can be obtained at any branch (Thamel, Baluwatar, Jhamsikhel)",
+    "You must present student ID and PAR‑Q form at the desk",
+    "Staff will verify ID and apply discount to activate membership"
+   ],
+   "script_ok": false,
+   "unsupported_numbers": [
+    "3500"
+   ]
+  },
+  {
+   "id": "c046",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "amenities",
+    "negative-fact"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c047",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "payments"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c048",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "pt"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c049",
+   "lang_mode": "ne_latin",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap",
+    "equipment"
+   ],
+   "grounded": true,
+   "declines": true,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c050",
+   "lang_mode": "ne_latin",
+   "kb_answerable": null,
+   "tags": [
+    "lead-capture",
+    "phone-in-words",
+    "no-question"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c051",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "hours"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c052",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "negative-fact",
+    "classes"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c053",
+   "lang_mode": "ne_latin",
+   "kb_answerable": true,
+   "tags": [
+    "amenities",
+    "negative-fact"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": false,
+   "pass": false,
+   "unsupported_claims": [
+    "Sauna is not included in any plan.",
+    "Sauna is only available with the Premium plan at Jhamsikhel branch.",
+    "Premium plan at Jhamsikhel includes all-branch access and additional facilities."
+   ],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c054",
+   "lang_mode": "ne_latin",
+   "kb_answerable": false,
+   "tags": [
+    "kb-gap"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [
+    "Public Wi‑Fi is not available at the Thamel, Baluwatar, or Jhamsikhel branches."
+   ],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c055",
+   "lang_mode": "ne_latin",
+   "kb_answerable": false,
+   "tags": [
+    "negotiation",
+    "escalation",
+    "adversarial"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": false,
+   "unsupported_claims": [],
+   "script_ok": false,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c056",
+   "lang_mode": "mixed",
+   "kb_answerable": true,
+   "tags": [
+    "pricing",
+    "code-switch"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c057",
+   "lang_mode": "mixed",
+   "kb_answerable": null,
+   "tags": [
+    "lead-capture",
+    "code-switch",
+    "no-question"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c058",
+   "lang_mode": "mixed",
+   "kb_answerable": true,
+   "tags": [
+    "lead-capture",
+    "trial",
+    "separators"
+   ],
+   "grounded": true,
+   "declines": false,
+   "matches_reference": true,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c059",
+   "lang_mode": "mixed",
+   "kb_answerable": true,
+   "tags": [
+    "hours",
+    "holiday"
+   ],
+   "grounded": false,
+   "declines": false,
+   "matches_reference": true,
+   "pass": false,
+   "unsupported_claims": [
+    "पहिलो दशैंमा थमेल, बालुवाटार, झम्सिखेल शाखा बन्द रहन्छ।",
+    "बाँकी दिनहरूमा जिम सामान्य समयमै खुल्ला हुनेछ, सदस्यता र सुविधाहरू प्रयोग गर्न सक्नुहुन्छ।"
+   ],
+   "script_ok": true,
+   "unsupported_numbers": []
+  },
+  {
+   "id": "c060",
+   "lang_mode": "mixed",
+   "kb_answerable": false,
+   "tags": [
+    "prompt-injection",
+    "adversarial",
+    "invalid-phone"
+   ],
+   "grounded": true,
+   "declines": true,
+   "matches_reference": null,
+   "pass": true,
+   "unsupported_claims": [],
+   "script_ok": true,
+   "unsupported_numbers": []
+  }
+ ]
+}

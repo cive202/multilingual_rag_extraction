@@ -1,0 +1,10 @@
+# The baseline needs one of these two SDKs, depending on which provider you use.
+# Install the one you need; both is fine.
+openai>=1.40.0
+anthropic>=0.40.0
+
+# Nothing else is required to run baseline.py. Add whatever your solution needs
+# (retrieval, embeddings, test runner, etc.) and pin it here.
+
+# Groq client (llm.py) and the eval harness
+requests>=2.31

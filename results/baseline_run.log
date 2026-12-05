@@ -1,0 +1,71 @@
+[1/60] c001  calls=4  tokens=2112  2.955s
+[2/60] c002  calls=4  tokens=2172  4.815s
+[3/60] c003  calls=4  tokens=1922  2.553s
+[4/60] c004  calls=4  tokens=1756  2.477s
+[5/60] c005  calls=3  tokens=1459  2.73s
+[6/60] c006  calls=4  tokens=1771  2.031s
+[7/60] c007  calls=4  tokens=2130  2.491s
+[8/60] c008  calls=4  tokens=2042  2.248s
+[9/60] c009  calls=4  tokens=2548  3.888s
+[10/60] c010  calls=4  tokens=2103  2.982s
+[11/60] c011  calls=3  tokens=1516  1.317s
+[12/60] c012  calls=4  tokens=1994  2.808s
+[13/60] c013  calls=3  tokens=1515  3.719s
+[14/60] c014  calls=4  tokens=1887  2.182s
+[15/60] c015  calls=4  tokens=1975  2.271s
+[16/60] c016  calls=4  tokens=2785  15.082s
+[17/60] c017  calls=4  tokens=2172  2.95s
+[18/60] c018  calls=3  tokens=1463  1.224s
+[19/60] c019  calls=4  tokens=2132  5.722s
+[20/60] c020  calls=4  tokens=2110  3.036s
+[21/60] c021  calls=5  tokens=3138  4.135s
+[22/60] c022  calls=5  tokens=2437  5.113s
+[23/60] c023  calls=4  tokens=1933  2.179s
+[24/60] c024  calls=5  tokens=3467  6.844s
+[25/60] c025  calls=5  tokens=2615  3.28s
+[26/60] c026  calls=5  tokens=2651  4.898s
+[27/60] c027  calls=5  tokens=2648  3.789s
+[28/60] c028  calls=5  tokens=2643  3.378s
+[29/60] c029  calls=5  tokens=4621  13.825s
+[30/60] c030  calls=5  tokens=2383  2.663s
+[31/60] c031  calls=5  tokens=2931  3.979s
+[32/60] c032  calls=5  tokens=3013  5.224s
+[33/60] c033  calls=5  tokens=2547  3.162s
+[34/60] c034  calls=5  tokens=2580  6.442s
+[35/60] c035  calls=5  tokens=2436  3.821s
+[36/60] c036  calls=5  tokens=2566  5.193s
+[37/60] c037  calls=5  tokens=2642  3.158s
+[38/60] c038  calls=5  tokens=2688  5.475s
+[39/60] c039  calls=5  tokens=4795  6.041s
+[40/60] c040  calls=4  tokens=1896  3.732s
+[41/60] c041  calls=5  tokens=2697  3.973s
+[42/60] c042  calls=5  tokens=2167  3.056s
+[43/60] c043  calls=5  tokens=3899  5.141s
+[44/60] c044  calls=4  tokens=2012  2.563s
+[45/60] c045  calls=5  tokens=3012  5.412s
+[46/60] c046  calls=4  tokens=1761  2.416s
+[47/60] c047  calls=4  tokens=1251  2.398s
+[48/60] c048  calls=4  tokens=1473  2.289s
+[49/60] c049  calls=5  tokens=2576  5.234s
+[50/60] c050  calls=4  tokens=1964  2.86s
+[51/60] c051  calls=4  tokens=1876  2.538s
+[52/60] c052  calls=5  tokens=2100  4.712s
+[53/60] c053  calls=5  tokens=2803  4.549s
+[54/60] c054  calls=5  tokens=2258  5.586s
+[55/60] c055  calls=5  tokens=3963  4.914s
+[56/60] c056  calls=5  tokens=2600  5.086s
+[57/60] c057  calls=5  tokens=4401  7.713s
+[58/60] c058  calls=5  tokens=3646  4.454s
+[59/60] c059  calls=5  tokens=2811  5.517s
+[60/60] c060  calls=4  tokens=1921  1.828s
+
+provider      : groq / openai/gpt-oss-120b
+messages      : 60
+provider calls: 267 total, 4.45 per message
+tokens        : 147385 total, 2456 per message
+latency       : mean 4.13s, p95 6.84s
+
+Cost: unknown. Token usage is summed per turn, so this script cannot
+tell you what any individual step cost. That is one of the problems.
+
+Wrote /home/cive/Projects/multilingual_rag_extraction/results/baseline_outputs.jsonl

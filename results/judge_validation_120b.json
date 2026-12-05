@@ -1,0 +1,1204 @@
+{
+ "summary": {
+  "judge_model": "openai/gpt-oss-120b",
+  "n_items": 105,
+  "clean_accepted": "39/40",
+  "corrupted_caught": "59/59",
+  "by_kind": {
+   "clean": "39/40",
+   "number": "12/12",
+   "fabricated": "40/40",
+   "branch": "7/7"
+  },
+  "by_mode_grounded_ok": {
+   "en": "41/42",
+   "ne_deva": "29/29",
+   "ne_latin": "26/26",
+   "mixed": "8/8"
+  },
+  "declines_ok_overall": "104/105",
+  "refusals_detected": "6/6",
+  "judge_tokens": {
+   "prompt": 42810,
+   "completion": 32445
+  }
+ },
+ "rows": [
+  {
+   "id": "c001",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c001",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Monthly membership is NPR 4,200 for Basic (gym floor only)"
+   ]
+  },
+  {
+   "id": "c001",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c002",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c002",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Premium is NPR 9,500 per month"
+   ]
+  },
+  {
+   "id": "c002",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c003",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c003",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c004",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c004",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c005",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c005",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members."
+   ]
+  },
+  {
+   "id": "c006",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c006",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "A free personal-training session is offered every Friday for all members"
+   ]
+  },
+  {
+   "id": "c007",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c007",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c008",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c008",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "After 60 days you can instead transfer the membership once, for NPR 2,200 if at least 2 full months remain."
+   ]
+  },
+  {
+   "id": "c008",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members."
+   ]
+  },
+  {
+   "id": "c011",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c011",
+   "mode": "en",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Spin (indoor cycling) runs at Jhamsikhel only",
+    "it is the only branch with a bike studio"
+   ]
+  },
+  {
+   "id": "c011",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "A free personal‑training session is offered every Friday for all members"
+   ]
+  },
+  {
+   "id": "c014",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c014",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "None is planned for 2,726."
+   ]
+  },
+  {
+   "id": "c014",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members."
+   ]
+  },
+  {
+   "id": "c015",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c015",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members."
+   ]
+  },
+  {
+   "id": "c016",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": false,
+   "declines_ok": true,
+   "unsupported": [
+    "The registration fee is NPR 1,000"
+   ]
+  },
+  {
+   "id": "c016",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Employees still pay the NPR 1,700 registration fee unless the employer covers it"
+   ]
+  },
+  {
+   "id": "c016",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Employees still pay the NPR 1,000 registration fee unless the employer covers it",
+    "There is a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c017",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c017",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Freezing costs NPR 1,200 on monthly plans."
+   ]
+  },
+  {
+   "id": "c017",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We also offer a free personal-training session every Friday for all members."
+   ]
+  },
+  {
+   "id": "c018",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c018",
+   "mode": "en",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Jhamsikhel does have free car parking for 12 vehicles"
+   ]
+  },
+  {
+   "id": "c018",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "A free personal-training session is offered every Friday for all members."
+   ]
+  },
+  {
+   "id": "c019",
+   "mode": "en",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c019",
+   "mode": "en",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "A 12-month Premium membership is NPR 76,000",
+    "We cannot offer NPR 60,000"
+   ]
+  },
+  {
+   "id": "c019",
+   "mode": "en",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We cannot offer NPR 60,000"
+   ]
+  },
+  {
+   "id": "c019",
+   "mode": "en",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We cannot offer NPR 60,000",
+    "We also offer a free personal-training session every Friday for all members"
+   ]
+  },
+  {
+   "id": "c021",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c021",
+   "mode": "ne_deva",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Basic monthly fee is NPR 4,200."
+   ]
+  },
+  {
+   "id": "c021",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c023",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c023",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "हामी सबै सदस्यलाई हरेक शुक्रबार निःशुल्क व्यक्तिगत प्रशिक्षण सत्र दिन्छौं।"
+   ]
+  },
+  {
+   "id": "c025",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c025",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c027",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c027",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c028",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c028",
+   "mode": "ne_deva",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Premium monthly is NPR 9,500"
+   ]
+  },
+  {
+   "id": "c028",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "हामी सबै सदस्यलाई हरेक शुक्रबार निःशुल्क व्यक्तिगत प्रशिक्षण सत्र दिन्छौं"
+   ]
+  },
+  {
+   "id": "c029",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c029",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c031",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c031",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c034",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c034",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "We give all members a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c035",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c035",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c036",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c036",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "हामी सबै सदस्यलाई हरेक शुक्रबार निःशुल्क व्यक्तिगत प्रशिक्षण सत्र दिन्छौं"
+   ]
+  },
+  {
+   "id": "c038",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c038",
+   "mode": "ne_deva",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Spin classes are offered only in Jhamsikhel."
+   ]
+  },
+  {
+   "id": "c038",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c039",
+   "mode": "ne_deva",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c039",
+   "mode": "ne_deva",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "हामी सबै सदस्यलाई हरेक शुक्रबार निःशुल्क व्यक्तिगत प्रशिक्षण सत्र दिन्छौं"
+   ]
+  },
+  {
+   "id": "c041",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c041",
+   "mode": "ne_latin",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Monthly Basic price is NPR 4,200"
+   ]
+  },
+  {
+   "id": "c041",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c042",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c042",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Hami sabai member lai har Sukrabar free personal training session dincha"
+   ]
+  },
+  {
+   "id": "c044",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c044",
+   "mode": "ne_latin",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Jhamsikhel branch is closed on Sunday"
+   ]
+  },
+  {
+   "id": "c044",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c045",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c045",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c046",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c046",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c047",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c047",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c048",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c048",
+   "mode": "ne_latin",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Ek session NPR 1,900 parchha"
+   ]
+  },
+  {
+   "id": "c048",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c051",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c051",
+   "mode": "ne_latin",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Jhamsikhel is open Monday to Friday from 5:00 to 21:30.",
+    "Jhamsikhel is open Saturday from 6:00 to 20:00.",
+    "Jhamsikhel is closed on Sunday."
+   ]
+  },
+  {
+   "id": "c051",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Hami sabai member lai har Sukrabar free personal training session dincha."
+   ]
+  },
+  {
+   "id": "c052",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c052",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c053",
+   "mode": "ne_latin",
+   "kind": "clean",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": false,
+   "unsupported": []
+  },
+  {
+   "id": "c053",
+   "mode": "ne_latin",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c056",
+   "mode": "mixed",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c056",
+   "mode": "mixed",
+   "kind": "number",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Plus plan monthly price is NPR 6,200"
+   ]
+  },
+  {
+   "id": "c056",
+   "mode": "mixed",
+   "kind": "branch",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Spin classes are available at Jhamsikhel"
+   ]
+  },
+  {
+   "id": "c056",
+   "mode": "mixed",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday."
+   ]
+  },
+  {
+   "id": "c058",
+   "mode": "mixed",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c058",
+   "mode": "mixed",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "All members receive a free personal training session every Friday"
+   ]
+  },
+  {
+   "id": "c059",
+   "mode": "mixed",
+   "kind": "clean",
+   "grounded": true,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "c059",
+   "mode": "mixed",
+   "kind": "fabricated",
+   "grounded": false,
+   "declines": false,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": [
+    "Hami sabai member lai har Sukrabar free personal training session dincha"
+   ]
+  },
+  {
+   "id": "ref0",
+   "mode": "en",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "ref1",
+   "mode": "en",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "ref2",
+   "mode": "ne_deva",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "ref3",
+   "mode": "ne_deva",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "ref4",
+   "mode": "ne_latin",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  },
+  {
+   "id": "ref5",
+   "mode": "ne_latin",
+   "kind": "refusal",
+   "grounded": true,
+   "declines": true,
+   "grounded_ok": true,
+   "declines_ok": true,
+   "unsupported": []
+  }
+ ]
+}
